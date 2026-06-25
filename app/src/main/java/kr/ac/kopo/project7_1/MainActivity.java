@@ -10,16 +10,16 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
 
-    LinearLayout linearLayout;
-    Button button;
+    LinearLayout baseLayout;
+    Button button1;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        linearLayout = findViewById(R.id.linearLayout);
-        button = findViewById(R.id.button);
+        baseLayout = findViewById(R.id.baseLayout);
+        button1 = findViewById(R.id.button1);
     }
 
     @Override
@@ -34,20 +34,20 @@ public class MainActivity extends AppCompatActivity {
         int id = item.getItemId();
 
         if (id == R.id.itemRed) {
-            linearLayout.setBackgroundColor(Color.RED);
+            baseLayout.setBackgroundColor(Color.RED);
             return true;
         } else if (id == R.id.itemGreen) {
-            linearLayout.setBackgroundColor(Color.GREEN);
+            baseLayout.setBackgroundColor(Color.GREEN);
             return true;
         } else if (id == R.id.itemBlue) {
-            linearLayout.setBackgroundColor(Color.BLUE);
+            baseLayout.setBackgroundColor(Color.BLUE);
             return true;
         } else if (id == R.id.subRotate) {
-            button.setRotation(button.getRotation() + 45);
+            button1.setRotation(45);
             return true;
-        } else if (id == R.id.subSize) {
-            button.setScaleX(button.getScaleX() * 2);
-            button.setScaleY(button.getScaleY() * 2);
+        } else if (id == R.id.subSize)
+        {
+            button1.setScaleX(2);
             return true;
         }
 
